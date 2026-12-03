@@ -177,7 +177,7 @@ RETURN SWITCH(TRUE(), x > 0.25, "High reliance on other income", x > 0.10, "Mode
 
 ### Screenshots
 
-![Overview](images/page1_overview.png)
+![Overview](Screenshot 2026-12-03 180958.png)
 ![Profitability and Earnings Quality](images/page2_profitability.png)
 ![Balance Sheet, Cash and Safety](images/page3_balance_sheet.png)
 ![Scorecard and Insights](images/page4_scorecard.png)
