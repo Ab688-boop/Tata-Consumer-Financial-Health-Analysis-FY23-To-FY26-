@@ -180,7 +180,7 @@ RETURN SWITCH(TRUE(), x > 0.25, "High reliance on other income", x > 0.10, "Mode
 ![Overview](https://github.com/Ab688-boop/Tata-Consumer-Financial-Health-Analysis-FY23-To-FY26-/blob/150a141da8f10d5a17251bcf79beec1ba083e32b/Screenshot%202026-12-03%20180958.png)
 ![Profitability and Earnings Quality](https://github.com/Ab688-boop/Tata-Consumer-Financial-Health-Analysis-FY23-To-FY26-/blob/71fd62fa8228b9b646b9709e3d75cfc33c6e0c7e/Screenshot%202026-12-03%20181242.png)
 ![Balance Sheet, Cash and Safety](https://github.com/Ab688-boop/Tata-Consumer-Financial-Health-Analysis-FY23-To-FY26-/blob/7f8c6e8c50f53cbdbfc2310d81c2e7ffc8ead43b/Screenshot%202026-12-03%20181325.png)
-![Scorecard and Insights](images/page4_scorecard.png)
+![Scorecard and Insights](https://github.com/Ab688-boop/Tata-Consumer-Financial-Health-Analysis-FY23-To-FY26-/blob/e68b2a6a6f4f6af58c6e942b8abe415e92ebdcb7/Screenshot%202026-12-03%20181033.png)
 
 ---
 
